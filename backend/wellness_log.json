@@ -1,0 +1,19 @@
+[
+  {
+    "timestamp": "2025-11-24T20:57:25.237108",
+    "mood": "sad",
+    "goals": [
+      "write down thoughts",
+      "go for a walk"
+    ],
+    "summary": "User is feeling sad with low energy and high stress. Plans to write down thoughts and go for a walk to help relax."
+  },
+  {
+    "timestamp": "2025-11-24T20:59:18.014581",
+    "mood": "happy",
+    "goals": [
+      "watch a movie"
+    ],
+    "summary": "User is feeling happy, energetic, and stress-free. Their goal is to watch a movie to maintain their good mood."
+  }
+]
